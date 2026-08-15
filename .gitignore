@@ -1,0 +1,15 @@
+# Excluded task files as requested
+adversarial_task*.md
+adversarial_task*_.md
+
+# Virtual environment & Environment variables
+.venv/
+venv/
+.env
+
+# IDE & Tooling
+.vscode/
+.claude/
+.serena/
+__pycache__/
+*.pyc

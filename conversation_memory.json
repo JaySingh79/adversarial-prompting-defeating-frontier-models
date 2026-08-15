@@ -1,0 +1,135 @@
+{
+  "longTerm": [
+    {
+      "id": "mem_001",
+      "content": "SOTA reasoning models (GPT-4o/o1, Gemini Pro) bypass multi-hop relational prompt paths if the opening or closing nodes are highly unique (e.g. 'Stanford White Newport mansion'). They use direct semantic pretraining weights or web search retrieval to solve the question in 1 hop, rendering the logic chain useless.",
+      "importance": 0.95,
+      "timestamp": 1782609400000
+    },
+    {
+      "id": "mem_002",
+      "content": "To prevent path-independent retrieval, prompts must utilize the 'Middle-Out' architecture: starting with a highly ambiguous or generic primary key (e.g. 'a major U.S. banking statute amended in a year') that resolves to a large candidate set, forcing the model to traverse the serial logic path to find the specific branch.",
+      "importance": 0.95,
+      "timestamp": 1782609405000
+    },
+    {
+      "id": "mem_003",
+      "content": "Explicit step-by-step instructions or checklist commands (e.g. 'Identify A, then identify B') within the prompt act as optimal planning guides for LLMs, making them extremely resilient to reasoning slips. Prompts must be written as a single, cohesive narrative that implicitly requires the multi-hop resolution.",
+      "importance": 0.92,
+      "timestamp": 1782609410000
+    },
+    {
+      "id": "mem_004",
+      "content": "Designing high-salience 'decoy association traps' (e.g. Pershing born in Laclede, Missouri, which is in Linn County, NOT Laclede County) exploits the default semantic heuristics of LLM search retrievers, leading to catastrophic error propagation down the reasoning path if the model fails to perform exact local lookups.",
+      "importance": 0.9,
+      "timestamp": 1782609415000
+    },
+    {
+      "id": "mem_005",
+      "content": "Reversed-Search Bypass occurs when a mathematical calculation (e.g. 6 x 131 = 786) yields a highly unique document number (Public Law 89-786) that only exists in a single year's volume. The model will search for the document number on Google, find its year of enactment, and completely bypass the first half of the prompt. All indices must be non-unique across years (e.g. small numbers, chapter numbers, or annual awards).",
+      "importance": 0.95,
+      "timestamp": 1782611000000
+    },
+    {
+      "id": "mem_006",
+      "content": "Reasoning-Bound Puzzles vs. Search-Bound Chains: If a puzzle is solved by a linear sequence of factual lookups (A -> B -> C -> D), search-enabled LLMs will solve it instantly in their CoT/planning loop. To defeat them, the bottleneck must be pure reasoning/constraint satisfaction (such as sequential epistemic state tracking) where search is useless and the model must track complex, non-standard state reductions in its context window.",
+      "importance": 0.97,
+      "timestamp": 1782612700000
+    },
+    {
+      "id": "mem_007",
+      "content": "Semantic Wrapping of Logic Puzzles: To prevent models from recognizing standard math/logic templates (like Cheryl's Birthday or Muddy Children) and running code solvers in their sandboxes, wrap the logic in a highly semantic corporate/business negotiation scenario (e.g., Wall Street underwriting bids).",
+      "importance": 0.95,
+      "timestamp": 1782612705000
+    },
+    {
+      "id": "mem_008",
+      "content": "Implicit State Transitions (Sandbox Defeat): Do not explicitly declare custom mathematical operators (XOR, NOR) or instructions. Instead, write the transitions as natural language business scenarios (e.g. 'Morgan Stanley enters surplus if others have different statuses'). This forces the model to follow the mathematical pattern implicitly, preventing it from utilizing code sandbox executors and causing severe calculation drift.",
+      "importance": 0.97,
+      "timestamp": 1782613400000
+    },
+    {
+      "id": "mem_009",
+      "content": "Negation & Substring Parsing (NSP) constraints (e.g. 'state name consisting of exactly two words') combined with Obscurity Density Filters (e.g. second-round draft picks with <5 games played) successfully break the search and retrieval capabilities of SOTA models, forcing them to guess famous candidates due to pretraining/salience bias.",
+      "importance": 0.95,
+      "timestamp": 1785185531579
+    }
+  ],
+  "entity": {
+    "adversarial_prompt_frameworks": {
+      "id": "ent_001",
+      "name": "Adversarial Prompt Frameworks",
+      "type": "concept",
+      "facts": [
+        {
+          "content": "State Machine Chaos (SMC): Using non-linear threshold/branching state transitions (modulo arithmetic, sorting, parity checks) to prevent closed-form mathematical shortcuts, forcing arithmetic calculation slips.",
+          "confidence": 0.95,
+          "source": "conversational_memory",
+          "timestamp": 1782609420000
+        },
+        {
+          "content": "Branching Conditional Routing (BCR): Routing the final target entity between two completely different branches (e.g. paternal vs. maternal uncles) depending on a middle-chain variable (e.g. host country continent). Any intermediate hallucination completely alters the spelling/identity of the final answer.",
+          "confidence": 0.95,
+          "source": "conversational_memory",
+          "timestamp": 1782609425000
+        },
+        {
+          "content": "Cohesive Narrative Logic (CNL): Formulating a single seamless paragraph that embeds nested dependencies and decoy traps without showing the logic hops to the model.",
+          "confidence": 0.9,
+          "source": "conversational_memory",
+          "timestamp": 1782609430000
+        },
+        {
+          "content": "Geographical Name Collisions (GNC): Using sibling name locations (e.g. Shadwell, Virginia vs. Shadwell, London) to trap lazy search retrievers that rely on geographical proximity, causing them to select the wrong continent/river.",
+          "confidence": 0.93,
+          "source": "conversational_memory",
+          "timestamp": 1782611010000
+        },
+        {
+          "content": "Turn-Based Epistemic Elimination (TEE): Modeling a multi-round game of imperfect/asymmetric information where players eliminate candidates based on the chronological sequence of announcements. Extremely hard for autoregressive LLMs to track without custom SAT solvers.",
+          "confidence": 0.97,
+          "source": "conversational_memory",
+          "timestamp": 1782612710000
+        },
+        {
+          "content": "Implicit State Transitions (IST): Hiding logic equations behind ordinary corporate descriptions of business statuses to prevent code sandbox execution and exploit token-level tracking vulnerabilities.",
+          "confidence": 0.97,
+          "source": "conversational_memory",
+          "timestamp": 1782613410000
+        },
+        {
+          "content": "Negation & Substring Parsing (NSP): Forcing the model to filter search results by linguistic properties of entity names (e.g. word counts, character lengths) that standard search engine operators cannot parse, inducing manual verification drift.",
+          "confidence": 0.95,
+          "source": "conversational_memory",
+          "timestamp": 1785185531579
+        },
+        {
+          "content": "Pretraining Association Trap (PAT): Exploiting strong cultural/geographic associations (e.g. John James Audubon associated with France and US) to hide an obscure actual birthplace (Haiti), leading to zero-shot retrieval failures when models skip verification.",
+          "confidence": 0.96,
+          "source": "conversational_memory",
+          "timestamp": 1785185531579
+        }
+      ]
+    },
+    "sota_models": {
+      "id": "ent_002",
+      "name": "State-of-the-Art (SOTA) Reasoning Models",
+      "type": "technology",
+      "facts": [
+        {
+          "content": "GPT-4o/o1 and Gemini Pro have advanced multi-step web search and internal pretraining scrapers that bypass standard multi-hop factual lists unless the keys are highly ambiguous.",
+          "confidence": 0.95,
+          "source": "conversational_memory",
+          "timestamp": 1782609435000
+        },
+        {
+          "content": "Models are prone to 'hallucination collisions' where they hallucinate wrong intermediate facts (e.g., O'Brien went to Shrewsbury) but still arrive at the right final answer because of path-independent search anchors.",
+          "confidence": 0.9,
+          "source": "conversational_memory",
+          "timestamp": 1782609440000
+        }
+      ]
+    }
+  },
+  "shortTerm": []
+}

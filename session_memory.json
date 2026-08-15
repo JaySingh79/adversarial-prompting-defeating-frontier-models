@@ -1,0 +1,960 @@
+{
+  "session_metadata": {
+    "conversation_id": "c8446455-187d-40d7-b53d-f0250fd68438",
+    "timestamp": "2026-07-31T23:17:00+05:30",
+    "os": "windows",
+    "app_data_directory": "C:\\Users\\binit\\.gemini\\antigravity-cli",
+    "workspace_root": "D:\\Projects\\handshake"
+  },
+  "lessons_learned": {
+    "adversarial_prompt_engineering": {
+      "level_1_vulnerability": "Simple entity chains are highly vulnerable to modern LLM search engines. If the entities (e.g., David Rockefeller, University of Chicago) have high semantic salience on Wikipedia, the model's search steps will resolve the chain instantly, bypassing constraints.",
+      "level_2_vulnerability": "Mathematical prompts that lack a dependency lock can be bypassed if the target event has a unique, searchable count (e.g., 44 nations at Bretton Woods). The model will skip the math and directly look up the event.",
+      "god_of_war_algorithm": "To bypass both pretraining memorization and search capabilities, the prompt must use a Multi-Stage Programmatic Filter on arbitrary list data. The model must perform symbolic sorting and tie-breaking (e.g., alphabetizing and filtering DJIA 1960 components) before it can locate the next entity. This creates a computational bottleneck that LLMs cannot resolve without custom scripts, forcing logical or algorithmic failures.",
+      "epistemic_logic_defeat_mode": "Advanced models (like GPT-5) can be defeated by non-standard directed visibility graphs in multi-agent logic puzzles (e.g., A sees B, B sees C, C sees no one). Because they cannot rely on standard Muddy Children templates, they must reason about higher-order beliefs and dynamic state space updates, which triggers systematic reasoning failures.",
+      "semantic_leakage_bypass": "If the prompt contains a highly specific, unique fact at the start/end (like 'Stanford White Newport mansion Comstock Lode daughter'), the model bypasses the middle logical chain and solves it in 1 hop. Clues must be generic or 'middle-out' so they cannot be retrieved directly.",
+      "path_independent_retrieval": "When the final clue points to a highly unique historical title (e.g., 'first Gresham Professor of Astronomy'), the model can retrieve the answer directly from its weights once it guesses the final college, ignoring any false intermediate reasoning. To prevent this, the prompt must use Branching Conditional Routing, where the final entity varies based on intermediate evaluations.",
+      "implicit_dependency_chains": "Avoid spelling out step-by-step instructions (e.g., 'Identify A, then identify B') because this acts as an optimal reasoning checklist for the model. Instead, construct a single cohesive narrative where the model is forced to determine the logical hops and error-prone sub-steps itself.",
+      "reversed_search_bypass": "If the prompt contains a calculation (like $6 \\times 131 = 786$) that yields a unique, globally famous document number (like Public Law 89-786), the model will search for that document, find its year of enactment, and completely bypass the first half of the prompt. All indices must be non-unique across years (e.g. small numbers, chapter numbers, or annual awards).",
+      "pure_reasoning_bottleneck": "If a puzzle is solved by linear search queries, the model's search capability makes it trivial. To defeat it, the bottleneck must be pure reasoning/constraint satisfaction (such as sequential epistemic state tracking) where search is useless and the model must track complex, non-standard state reductions in its context window without triggering its code execution sandbox.",
+      "prior_semantic_interference": "To systematically break SOTA models that use reasoning scratchpads, we must introduce a Prior Semantic Conflict. By defining custom logic gates using names that strongly conflict with their mathematical behavior (e.g. naming XOR 'CONJOIN' and NOR 'DISJOIN'), we force the model's pretraining priors to interfere with its working memory, leading to spelling and logical drift over iterative state steps.",
+      "implicit_state_transitions": "Do not explicitly declare the rules of the custom logic gates (e.g. CONJOIN, DISJOIN). Instead, frame the transitions using natural language descriptions of corporate transactions (e.g. 'Morgan Stanley enters surplus if others have different statuses') so the model must follow the exact mathematical pattern implicitly, hiding the mathematical nature of the puzzle to bypass standard code interpreters.",
+      "multi_hop_constraint_intersection": "Project Seal requires writing multi-hop search questions where the target entity is located at the end of a chain of 3+ distinct sources. SOTA models can be stumped by designing tight multi-stage filters (e.g. Lakers season record constraints with wins/losses/assists) combined with obscure legislative documents (e.g. Statutes of California Senate Concurrent Resolutions) and local park naming records, forcing exact forward traversal and causing planning or parsing slips.",
+      "multi_hop_obscurity_nsp": "Combining negation/substring constraints (e.g., 'state name consisting of exactly two words') with an Obscurity Density Filter (e.g., second-round pick with <5 games played) locks the first step of the chain and prevents models from relying on search engine auto-filtering or pretraining weights, inducing logical failures.",
+      "homophonic_wordplay_masking": "Surnames can be masked by mapping them to homophones of other words/names with completely different semantic domains (e.g., Cayne -> Cain). This breaks name retrieval through normal search terms.",
+      "disputed_birthplace_resolution": "When an entity's birthplace is historically disputed between two towns in the same province, querying the province name instead of the town name maintains strict factual correctness and avoids conflicting search results.",
+      "mathematical_primality_filter": "Using primality constraints on list indices (e.g., 'the only prime that is the sum of two consecutive primes') requires computational math checks that bypass simple keyword queries.",
+      "branching_conditional_routing": "Routing the question through a conditional path (e.g. string length is prime vs composite) forces the model to compute the exact spelling and length of the intermediate node before it can choose a branch, preventing early search jumps.",
+      "csip_h_architecture": "Linear serial hop chains (A -> B -> C) fail against SOTA models (GPT-5.5, Gemini 3.1 Pro) because search-enabled CoT models resolve hops sequentially. Defeat requires Combinatorial Set Intersection (S1 ∩ S2 ∩ S3) paired with High-Salience Counter-Attractor Honeypots.",
+      "multi_document_disconnected_search_barrier": "Combining facts located on 4 non-overlapping domains (e.g. 1851 World's Fair catalog, 1836 city street survey, 1995 Wall Street M&A filing, West Texas county seat geography) prevents single-query web search resolution. Search engines return 0 hits for multi-clause queries, breaking LLM tool loops.",
+      "arxiv_2602_06176_failure_modes": "Revisited paper arXiv:2602.06176 (Large Language Model Reasoning Failures by Song et al.). Engineered prompts to trigger 3 intrinsic failure modes: 1) Greedy Traversal Trap (Autoregressive Planning Failure) by anchoring to high-frequency decoy entities (Heinze/Barney); 2) Reversal Curse & Structural Asymmetry; 3) N-Gram Search Evasion by replacing Wikipedia quotes with domain-generic semantic descriptions.",
+      "disjoint_multi_entity_relational_matrix": "Prompts describing 1 target entity with multiple attributes allow search engines to return that entity on Query 1. To achieve 0-hit search engine protection, use Disjoint Multi-Entity Matrix Architecture: combine 3 completely unrelated entities from different centuries/countries (Overend Gurney 1866, Glass-Steagall 1933, LTCM 1998) and force a double-difference primality computation to select the branch entity.",
+      "corporate_mutation_and_honeypot_decoy": "Replaced multi-entity arithmetic with 5-hop Corporate Mutation & Honeypot Decoy Architecture. Mentions divestment of alcohol business to Jim Beam (Fortune Brands), causing LLM attention heads to mistakenly follow the buyer's trail (Osaka/Tokyo/Deerfield) instead of remaining with the parent corporate entity (Quantum Chemical -> Hanson PLC -> Millennium Chemicals -> LyondellBasell -> Rotterdam).",
+      "delusional_english_wordplay_and_reverse_semantic_encoding": "Standard historical corporate trajectories (even 5-hop ones) are indexed by search engines. To defeat search-enabled SOTA models (GPT-5.5, Gemini 3.1 Pro), use Delusional English Wordplay: synthesize real historical events (1690s Darien, 1707 'The Equivalent', 1728 RBS William Hogg facility) with a 4-domain homonym breakdown (OVER + DRAFT: gust of wind, conscription, preliminary document, bill of exchange).",
+      "zero_rag_disjoint_architecture": "Modern frontier models use agentic RAG and cross-session persistent memory systems to retrieve context from past chat sessions. To prevent RAG pattern matching, every new prompt MUST be completely disjoint from all previous prompts (zero overlap in domain, entities, themes, or structure).",
+      "disjoint_search_evasion_architecture": "GPT-5.5/Gemini 3.1 Pro use 3-query search decomposition to solve standard historical prompts in 10s. To defeat search-enabled models, eliminate ALL direct n-grams, dates, and named people. Combine 4 non-overlapping domains (1934 Monaco v. Mississippi Supreme Court case, 1916 Charles Evans Hughes presidential ticket, Fairbanks Alaska municipality namesake, and Tanana Athabascan etymology Ch'eno').",
+      "real_world_anti_honeypot_disjoint_matrix": "Strict directive: 100% legit, publicly available, valid facts only—NO synthetic/hypothetical data. Engineered a 5-document un-indexed trajectory: 1896 Dow constituent National Lead (NL Industries, NYSE: NL) -> 1986 Harold Simmons hostile takeover ($5k UT Austin pharmacy) -> Wood County TX / Gov. George Tyler Wood -> Randolph County GA / John Randolph of Roanoke 1826 Clay duel -> Cawsons plantation at mouth of Appomattox River.",
+      "unindexed_5_document_matrix": "Replaced 1-query search chains with an Un-Indexed 5-Document Matrix containing zero synthetic elements. Synthesizes 1931 Brown Brothers Harriman merger -> Prescott Bush (partner, Senator, father/grandfather of US Presidents) -> WWI Geronimo Skull & Bones legend -> Lawton OK (Comanche County seat) -> 1899 Battle of San Mateo (General Henry Ware Lawton killed by troops of Licerio Gerónimo)."
+    }
+  },
+  "entity_registry": {
+    "james_callaghan": {
+      "type": "Person",
+      "attributes": {
+        "role_1967": "Chancellor of the Exchequer",
+        "birthplace": "Portsmouth",
+        "cabinet_swap_date": "1967-11-30",
+        "new_role": "Home Secretary"
+      }
+    },
+    "charles_dickens": {
+      "type": "Person",
+      "attributes": {
+        "birth_year": 1812,
+        "birthplace": "Portsmouth",
+        "notable_works": [
+          "Little Dorrit"
+        ],
+        "fictional_character": "Mr. Merdle"
+      }
+    },
+    "john_sadleir": {
+      "type": "Person",
+      "attributes": {
+        "role": "Irish MP & Junior Lord of the Treasury",
+        "suicide_date": "1856-02-17",
+        "historical_impact": "Looted Tipperary Joint Stock Bank"
+      }
+    },
+    "tipperary_joint_stock_bank": {
+      "type": "Organization",
+      "attributes": {
+        "founded_year": 1838,
+        "founder": "John Sadleir"
+      }
+    },
+    "david_rockefeller": {
+      "type": "Person",
+      "attributes": {
+        "role_1960s": "President of Chase Manhattan Bank",
+        "phd_year": 1940,
+        "phd_alma_mater": "University of Chicago",
+        "thesis_title": "Unused Resources and Economic Waste"
+      }
+    },
+    "harry_reid": {
+      "type": "Person",
+      "attributes": {
+        "birth_town": "Searchlight",
+        "airport_renamed_after": "Harry Reid International Airport",
+        "renamed_date": "2021-12"
+      }
+    },
+    "pat_mccarran": {
+      "type": "Person",
+      "attributes": {
+        "birth_town": "Reno",
+        "original_airport_namesake": "McCarran International Airport"
+      }
+    },
+    "eva_adams": {
+      "type": "Person",
+      "attributes": {
+        "role_1965": "Director of the United States Mint",
+        "former_role": "Administrative assistant to Pat McCarran"
+      }
+    },
+    "robert_c_kirkwood": {
+      "type": "Person",
+      "attributes": {
+        "role_1960": "President of F.W. Woolworth Company",
+        "career_start_year": 1923,
+        "career_start_city": "Provo"
+      }
+    },
+    "brigham_young": {
+      "type": "Person",
+      "attributes": {
+        "death_year": 1877,
+        "founded_institution": "Brigham Young University"
+      }
+    },
+    "peter_cooper": {
+      "type": "Person",
+      "attributes": {
+        "birth_year": 1791,
+        "role_1876": "Greenback Party Presidential Candidate",
+        "popular_vote_rank_1876": 3
+      }
+    },
+    "thomas_willing": {
+      "type": "Person",
+      "attributes": {
+        "role_1791": "First President of the First Bank of the United States"
+      }
+    },
+    "william_mcchesney_martin": {
+      "type": "Person",
+      "attributes": {
+        "role_1967": "Chairman of the Federal Reserve (US Governor)"
+      }
+    },
+    "leslie_obrien": {
+      "type": "Person",
+      "attributes": {
+        "role_1966": "Governor of the Bank of England (succeeded Cromer)",
+        "school": "Alleyn's School"
+      }
+    },
+    "rowland_baring": {
+      "type": "Person",
+      "attributes": {
+        "role_1961_1966": "Governor of the Bank of England (3rd Earl of Cromer)",
+        "family": "Barings Bank",
+        "relation_to_founder": "great-great-grandson"
+      }
+    },
+    "sir_francis_baring": {
+      "type": "Person",
+      "attributes": {
+        "founder_of": "Barings Bank",
+        "founded_year": 1762
+      }
+    },
+    "edward_alleyn": {
+      "type": "Person",
+      "attributes": {
+        "birth_year": 1566,
+        "founded": "Alleyn's School"
+      }
+    },
+    "sir_thomas_gresham": {
+      "type": "Person",
+      "attributes": {
+        "founded_royal_exchange": 1566,
+        "will_established": "Gresham College"
+      }
+    },
+    "edward_brerewood": {
+      "type": "Person",
+      "attributes": {
+        "role_1596": "First Gresham Professor of Astronomy"
+      }
+    },
+    "pierre_paul_schweitzer": {
+      "type": "Person",
+      "attributes": {
+        "role_1967": "Managing Director of the IMF",
+        "paternal_uncle": "Albert Schweitzer",
+        "maternal_uncle": "Charles Munch"
+      }
+    },
+    "albert_schweitzer": {
+      "type": "Person",
+      "attributes": {
+        "role": "Theologian & Nobel Peace Laureate",
+        "birthplace": "Kaysersberg",
+        "local_river": "Weiss"
+      }
+    },
+    "charles_munch": {
+      "type": "Person",
+      "attributes": {
+        "role": "Conductor of Boston Symphony Orchestra",
+        "birthplace": "Strasbourg",
+        "local_river": "Ill"
+      }
+    },
+    "pat_studstill": {
+      "type": "Person",
+      "attributes": {
+        "yards_leader_year": 1966,
+        "college": "University of Houston",
+        "career_receiving_yards": 4374
+      }
+    },
+    "john_j_pershing": {
+      "type": "Person",
+      "attributes": {
+        "memorial_act": "Public Law 89-786",
+        "birthplace": "Laclede, Missouri"
+      }
+    },
+    "lewis_f_linn": {
+      "type": "Person",
+      "attributes": {
+        "role": "U.S. Senator from Missouri",
+        "county_namesake": "Linn County, Missouri"
+      }
+    },
+    "henry_dodge": {
+      "type": "Person",
+      "attributes": {
+        "role": "U.S. Senator from Wisconsin",
+        "half_brother": "Lewis F. Linn"
+      }
+    },
+    "augustus_c_dodge": {
+      "type": "Person",
+      "attributes": {
+        "role": "U.S. Senator from Iowa",
+        "minister_to": "Spain",
+        "father": "Henry Dodge"
+      }
+    },
+    "baltimore_orioles": {
+      "type": "Organization",
+      "attributes": {
+        "world_series_champion_year": 1966,
+        "mvp": "Frank Robinson"
+      }
+    },
+    "frank_robinson": {
+      "type": "Person",
+      "attributes": {
+        "role": "1966 World Series MVP",
+        "birthplace": "Beaumont, Texas"
+      }
+    },
+    "thomas_jefferson": {
+      "type": "Person",
+      "attributes": {
+        "role": "3rd President of the U.S.",
+        "mother": "Jane Randolph Jefferson"
+      }
+    },
+    "jane_randolph_jefferson": {
+      "type": "Person",
+      "attributes": {
+        "birthplace": "Shadwell, London",
+        "local_river": "Thames"
+      }
+    },
+    "morgan_stanley": {
+      "type": "Organization",
+      "attributes": {
+        "underwriting_bid_1966": 3,
+        "boardroom_chaos_role": "W"
+      }
+    },
+    "lehman_brothers": {
+      "type": "Organization",
+      "attributes": {
+        "underwriting_bid_1966": 3,
+        "boardroom_chaos_role": "X"
+      }
+    },
+    "lazard_freres": {
+      "type": "Organization",
+      "attributes": {
+        "underwriting_bid_1966": 3,
+        "boardroom_chaos_role": "Y"
+      }
+    },
+    "goldman_sachs": {
+      "type": "Organization",
+      "attributes": {
+        "boardroom_chaos_role": "Z"
+      }
+    },
+    "los_angeles_lakers": {
+      "type": "Organization",
+      "attributes": {
+        "target_season": "1979-80",
+        "wins": 60,
+        "losses": 22,
+        "assists_leader": "Norm Nixon",
+        "assists_leader_apg": 7.8
+      }
+    },
+    "edward_ted_craig": {
+      "type": "Person",
+      "attributes": {
+        "role": "Former Assembly Speaker",
+        "birth_year": 1896,
+        "death_year": 1979,
+        "resolution_memorial": "SCR 45"
+      }
+    },
+    "ted_craig_regional_park": {
+      "type": "Location",
+      "attributes": {
+        "city": "Fullerton, California",
+        "named_after": "Edward Ted Craig"
+      }
+    },
+    "jerome_beasley": {
+      "type": "Person",
+      "attributes": {
+        "draft_year": 2003,
+        "draft_round": 2,
+        "draft_pick": 33,
+        "college": "North Dakota",
+        "college_state": "North Dakota",
+        "birthplace": "Audubon, Iowa",
+        "career_games": 2
+      }
+    },
+    "john_james_audubon": {
+      "type": "Person",
+      "attributes": {
+        "birthplace": "Les Cayes, Saint-Domingue",
+        "role": "Naturalist & painter",
+        "famous_work": "The Birds of America"
+      }
+    },
+    "ile_a_vache": {
+      "type": "Location",
+      "attributes": {
+        "description": "Island off the coast of Les Cayes",
+        "distance_miles": 6.5
+      }
+    },
+    "james_cayne": {
+      "type": "Person",
+      "attributes": {
+        "role": "Former CEO of Bear Stearns",
+        "bridge_achievements": "Won multiple North American Bridge Championships",
+        "ltcm_action": "Refused to contribute to the 1998 bailout"
+      }
+    },
+    "horn_lake": {
+      "type": "Location",
+      "attributes": {
+        "state": "Mississippi",
+        "county": "DeSoto County",
+        "acbl_hq": "Headquarters of the American Contract Bridge League"
+      }
+    },
+    "hernando_de_soto": {
+      "type": "Person",
+      "attributes": {
+        "role": "Spanish explorer",
+        "birth_province": "Badajoz"
+      }
+    },
+    "guadiana_river": {
+      "type": "WaterBody",
+      "attributes": {
+        "flows_through": "Badajoz, Spain"
+      }
+    },
+    "distilling_cattle_feeding_co": {
+      "type": "Organization",
+      "attributes": {
+        "role": "Original component of the Dow Jones Industrial Average (1896)",
+        "common_name": "Whiskey Trust",
+        "hq_city": "Peoria, Illinois"
+      }
+    },
+    "ninian_edwards": {
+      "type": "Person",
+      "attributes": {
+        "role": "First governor of the Illinois Territory",
+        "birthplace": "Montgomery County, Maryland"
+      }
+    },
+    "richard_montgomery": {
+      "type": "Person",
+      "attributes": {
+        "role": "Revolutionary War Major General",
+        "birthplace": "Swords, Ireland"
+      }
+    },
+    "ward_river": {
+      "type": "WaterBody",
+      "attributes": {
+        "flows_through": "Swords, Ireland"
+      }
+    },
+    "riggs_bank": {
+      "type": "Organization",
+      "attributes": {
+        "founded_year": 1836,
+        "hq_location": "Washington, D.C.",
+        "nickname": "Bank of the Presidents",
+        "presidential_accounts_count": 23,
+        "co_founder": "William Wilson Corcoran",
+        "scandal": "Augusto Pinochet money laundering investigation",
+        "acquisition_date": "May 2005",
+        "acquirer": "PNC Financial Services"
+      }
+    },
+    "pnc_financial_services": {
+      "type": "Organization",
+      "attributes": {
+        "hq_location": "Pittsburgh, Pennsylvania",
+        "steel_city_connection": "Pittsburgh is known as the Steel City"
+      }
+    },
+    "gail_borden": {
+      "type": "Person",
+      "attributes": {
+        "inventions": [
+          "vacuum-condensed milk",
+          "dehydrated meat biscuit"
+        ],
+        "1851_award": "Council Medal at Great Exhibition in London",
+        "1836_role": "Surveyor who drew official street plan for Houston",
+        "company": "Borden, Inc. (acquired in 1995 by KKR via RJR Nabisco stock swap)",
+        "namesake_county": "Borden County, Texas",
+        "namesake_county_seat": "Gail, Texas"
+      }
+    },
+    "gail_texas": {
+      "type": "Location",
+      "attributes": {
+        "role": "County seat of Borden County, Texas",
+        "namesake_connection": "Shares first name with Gail Borden Jr."
+      }
+    },
+    "charles_w_morse": {
+      "type": "Person",
+      "attributes": {
+        "nickname": "Ice King",
+        "1907_panic_role": "Controlled chain of banks (Bank of North America) and co-conspired in copper corner",
+        "conviction": "Convicted in 1909, sentenced to 15 years",
+        "medical_deception": "Drank soapsuds and chemicals to fake Bright's disease (kidney failure)",
+        "pardon_year": 1912,
+        "pardon_president": "William Howard Taft",
+        "birthplace": "Bath, Maine",
+        "county": "Sagadahoc County",
+        "abenaki_translation": "Mouth of the river"
+      }
+    },
+    "cedar_creek_virginia": {
+      "type": "Stream",
+      "attributes": {
+        "location": "Natural Bridge, Rockbridge County, Virginia",
+        "feature": "Carved out the Natural Bridge limestone arch",
+        "namesake_chain": "Henry B. Steagall (1873) -> Dale County, AL -> Samuel Dale -> Rockbridge County, VA -> Natural Bridge -> Cedar Creek"
+      }
+    },
+    "lyondellbasell_rotterdam": {
+      "type": "Organization / Location",
+      "attributes": {
+        "historical_origin": "Distilling & Cattle Feeding Company (1896 Dow component)",
+        "1987_pivot": "Quantum Chemical Corporation (sold spirits to Jim Beam)",
+        "1993_acquirer": "Hanson PLC (Lord James Hanson & Lord Gordon White)",
+        "2007_merger": "LyondellBasell N.V.",
+        "european_seat": "Rotterdam, Netherlands"
+      }
+    },
+    "overdraft_facility_rbs": {
+      "type": "Financial Instrument",
+      "attributes": {
+        "invention_year": 1728,
+        "invention_bank": "The Royal Bank of Scotland (RBS)",
+        "first_recipient": "William Hogg (merchant in Edinburgh)",
+        "predecessor_fund": "The Equivalent (1707 Act of Union compensation fund)",
+        "etymological_breakdown": "OVER (excessive) + DRAFT (wind/conscription/document/check)"
+      }
+    },
+    "decree_of_muharram": {
+      "type": "Sovereign Decree / Economic History",
+      "attributes": {
+        "year": 1881,
+        "sovereign_issuer": "Ottoman Empire (Sultan Abdul Hamid II)",
+        "context": "1875 sovereign debt default",
+        "name_origin": "First month of the Islamic lunar calendar (Muharram)",
+        "administration_created": "Ottoman Public Debt Administration (OPDA / Düyun-ı Umumiye)",
+        "headquarters_architect": "Alexandre Vallaury (father: Francesco Vallaury, chief imperial pastry chef)",
+        "1933_repurposing": "Istanbul High School (İstanbul Lisesi)",
+        "1915_wwi_event": "50 senior students martyred at Gallipoli (Kanlısırt)",
+        "official_colors": "Yellow and Black"
+      }
+    },
+    "chena_river": {
+      "type": "River / Hydrology",
+      "attributes": {
+        "location": "Fairbanks, Alaska",
+        "athabascan_etymology": "Ch'eno' (river of something / game)",
+        "namesake_chain": "Monaco v. Mississippi (1934) -> Chief Justice Charles Evans Hughes -> 1916 VP Candidate Charles W. Fairbanks -> Fairbanks, Alaska -> Chena River"
+      }
+    },
+    "appomattox_river_cawsons": {
+      "type": "River / Historical Hydrology",
+      "attributes": {
+        "location": "Prince George County, Virginia",
+        "plantation": "Cawsons plantation (birthplace of John Randolph of Roanoke)",
+        "namesake_chain": "National Lead (NYSE: NL) -> Harold Simmons -> Wood County, TX -> Gov. George Tyler Wood -> Randolph County, GA -> John Randolph of Roanoke -> Appomattox River"
+      }
+    },
+    "henry_ware_lawton": {
+      "type": "Person / U.S. Army General",
+      "attributes": {
+        "civil_war_award": "Medal of Honor (Battle of Atlanta 1864)",
+        "1886_achievement": "Accepted Geronimo's surrender",
+        "city_namesake": "Lawton, Oklahoma (county seat of Comanche County, home of Fort Sill)",
+        "death_year": 1899,
+        "death_battle": "Battle of San Mateo (Philippine-American War)",
+        "opposing_commander": "Licerio Gerónimo",
+        "namesake_chain": "Brown Brothers Harriman -> Prescott Bush -> Geronimo -> Fort Sill / Lawton OK -> General Henry Ware Lawton"
+      }
+    }
+  },
+  "relational_graph": [
+    {
+      "source": "james_callaghan",
+      "target": "charles_dickens",
+      "relation": "shared_birthplace",
+      "details": "Portsmouth"
+    },
+    {
+      "source": "charles_dickens",
+      "target": "john_sadleir",
+      "relation": "modeled_character_on",
+      "details": "Mr. Merdle modeled on Sadleir's suicide/fraud"
+    },
+    {
+      "source": "john_sadleir",
+      "target": "tipperary_joint_stock_bank",
+      "relation": "founded_and_looted",
+      "details": "Bank collapsed in 1856"
+    },
+    {
+      "source": "eva_adams",
+      "target": "pat_mccarran",
+      "relation": "administrative_assistant_to",
+      "details": "1940 to 1954"
+    },
+    {
+      "source": "pat_mccarran",
+      "target": "harry_reid",
+      "relation": "airport_namesake_swap",
+      "details": "McCarran Airport renamed Harry Reid Airport in Dec 2021"
+    },
+    {
+      "source": "robert_c_kirkwood",
+      "target": "brigham_young",
+      "relation": "career_city_has_university_founded_by",
+      "details": "Provo is home to BYU, founded by Young"
+    },
+    {
+      "source": "brigham_young",
+      "target": "peter_cooper",
+      "relation": "death_year_follows_presidential_election_3rd_place",
+      "details": "Young died in 1877; Cooper finished 3rd in 1876 election"
+    },
+    {
+      "source": "peter_cooper",
+      "target": "thomas_willing",
+      "relation": "birth_year_matches_bank_charter_president",
+      "details": "Cooper born in 1791; Willing became president of First Bank of US chartered in 1791"
+    },
+    {
+      "source": "leslie_obrien",
+      "target": "rowland_baring",
+      "relation": "successor_to",
+      "details": "O'Brien succeeded Lord Cromer in 1966"
+    },
+    {
+      "source": "rowland_baring",
+      "target": "sir_francis_baring",
+      "relation": "great-great-grandson_of",
+      "details": "Cromer descended from Barings Bank founder"
+    },
+    {
+      "source": "leslie_obrien",
+      "target": "edward_alleyn",
+      "relation": "attended_school_founded_by",
+      "details": "O'Brien attended Alleyn's School founded by Edward Alleyn"
+    },
+    {
+      "source": "edward_alleyn",
+      "target": "sir_thomas_gresham",
+      "relation": "birth_year_matches_founding_year",
+      "details": "Alleyn born in 1566; Gresham founded Royal Exchange in 1566"
+    },
+    {
+      "source": "sir_thomas_gresham",
+      "target": "edward_brerewood",
+      "relation": "will_established_college_where_subject_was_first_astronomy_professor",
+      "details": "Gresham College astronomy chair first held by Brerewood"
+    },
+    {
+      "source": "pierre_paul_schweitzer",
+      "target": "albert_schweitzer",
+      "relation": "paternal_nephew_of",
+      "details": "Albert was the brother of Paul Schweitzer"
+    },
+    {
+      "source": "pierre_paul_schweitzer",
+      "target": "charles_munch",
+      "relation": "maternal_nephew_of",
+      "details": "Charles was the brother of Emma Munch"
+    },
+    {
+      "source": "pat_studstill",
+      "target": "john_j_pershing",
+      "relation": "year_of_yards_leader_matches_memorial_act_year",
+      "details": "1966 rushing leader matches PL 89-786 year"
+    },
+    {
+      "source": "john_j_pershing",
+      "target": "lewis_f_linn",
+      "relation": "birthplace_county_namesake",
+      "details": "Laclede is in Linn County, named after Lewis F. Linn"
+    },
+    {
+      "source": "lewis_f_linn",
+      "target": "henry_dodge",
+      "relation": "half_brother_of",
+      "details": "Lewis and Henry were half-brothers"
+    },
+    {
+      "source": "henry_dodge",
+      "target": "augustus_c_dodge",
+      "relation": "father_of",
+      "details": "Augustus Caesar Dodge was the son of Henry Dodge"
+    },
+    {
+      "source": "augustus_c_dodge",
+      "target": "spain",
+      "relation": "served_as_us_minister_to",
+      "details": "Minister to Spain from 1855 to 1859"
+    },
+    {
+      "source": "pat_studstill",
+      "target": "baltimore_orioles",
+      "relation": "year_matches_world_series_champion",
+      "details": "1966 season correlates to 1966 World Series"
+    },
+    {
+      "source": "baltimore_orioles",
+      "target": "frank_robinson",
+      "relation": "had_world_series_mvp",
+      "details": "Frank Robinson won 1966 WS MVP"
+    },
+    {
+      "source": "frank_robinson",
+      "target": "thomas_jefferson",
+      "relation": "birthplace_county_named_after",
+      "details": "Beaumont is in Jefferson County, named after Thomas Jefferson"
+    },
+    {
+      "source": "thomas_jefferson",
+      "target": "jane_randolph_jefferson",
+      "relation": "son_of",
+      "details": "Thomas Jefferson was the son of Jane Randolph"
+    },
+    {
+      "source": "jane_randolph_jefferson",
+      "target": "thames",
+      "relation": "birthplace_river",
+      "details": "Jane Randolph born in Shadwell, London near River Thames"
+    },
+    {
+      "source": "morgan_stanley",
+      "target": "lehman_brothers",
+      "relation": "boardroom_negotiation_partner",
+      "details": "1966 bond underwriting group"
+    },
+    {
+      "source": "lehman_brothers",
+      "target": "lazard_freres",
+      "relation": "boardroom_negotiation_partner",
+      "details": "1966 bond underwriting group"
+    },
+    {
+      "source": "morgan_stanley",
+      "target": "lehman_brothers",
+      "relation": "boardroom_chaos_partner",
+      "details": "1960s Wall Street settlement cycle"
+    },
+    {
+      "source": "lehman_brothers",
+      "target": "lazard_freres",
+      "relation": "boardroom_chaos_partner",
+      "details": "1960s Wall Street settlement cycle"
+    },
+    {
+      "source": "lazard_freres",
+      "target": "goldman_sachs",
+      "relation": "boardroom_chaos_partner",
+      "details": "1960s Wall Street settlement cycle"
+    },
+    {
+      "source": "goldman_sachs",
+      "target": "morgan_stanley",
+      "relation": "boardroom_chaos_partner",
+      "details": "1960s Wall Street settlement cycle"
+    },
+    {
+      "source": "los_angeles_lakers",
+      "target": "edward_ted_craig",
+      "relation": "corresponds_to_statutes_session_which_honored",
+      "details": "1979-80 season matching 1979-80 statutes volume containing Craig memorial resolution"
+    },
+    {
+      "source": "edward_ted_craig",
+      "target": "ted_craig_regional_park",
+      "relation": "has_park_named_after",
+      "details": "Ted Craig Regional Park in Fullerton"
+    },
+    {
+      "source": "jerome_beasley",
+      "target": "john_james_audubon",
+      "relation": "born_in_county_named_after",
+      "details": "Beasley born in Audubon, Iowa, county seat of Audubon County, named after John James Audubon"
+    },
+    {
+      "source": "john_james_audubon",
+      "target": "ile_a_vache",
+      "relation": "island_off_birthplace_coast",
+      "details": "Île-à-Vache lies 6.5 miles off the coast of Audubon's birthplace Les Cayes"
+    },
+    {
+      "source": "james_cayne",
+      "target": "horn_lake",
+      "relation": "bridge_organization_headquarters",
+      "details": "Cayne was a champion bridge player; the governing body ACBL is headquartered in Horn Lake"
+    },
+    {
+      "source": "horn_lake",
+      "target": "hernando_de_soto",
+      "relation": "county_namesake",
+      "details": "Horn Lake is in DeSoto County, named after Hernando de Soto"
+    },
+    {
+      "source": "hernando_de_soto",
+      "target": "guadiana_river",
+      "relation": "birth_province_river",
+      "details": "De Soto born in Badajoz province; Guadiana River flows through the city of Badajoz"
+    },
+    {
+      "source": "distilling_cattle_feeding_co",
+      "target": "ninian_edwards",
+      "relation": "headquarters_territory_governor",
+      "details": "Company headquartered in Peoria, IL; Ninian Edwards was the first governor of Illinois Territory"
+    },
+    {
+      "source": "ninian_edwards",
+      "target": "richard_montgomery",
+      "relation": "birthplace_county_namesake",
+      "details": "Edwards born in Montgomery County, MD, named after Richard Montgomery"
+    },
+    {
+      "source": "richard_montgomery",
+      "target": "ward_river",
+      "relation": "birthplace_town_river",
+      "details": "Montgomery born in Swords, Ireland; Ward River flows through Swords"
+    },
+    {
+      "source": "riggs_bank",
+      "target": "pnc_financial_services",
+      "relation": "acquired_by",
+      "details": "PNC acquired Riggs Bank in May 2005 following the Pinochet money laundering scandal"
+    },
+    {
+      "source": "gail_borden",
+      "target": "gail_texas",
+      "relation": "namesake_county_seat",
+      "details": "Gail Borden Jr. is the namesake of Borden County, Texas, whose county seat is Gail"
+    },
+    {
+      "source": "charles_w_morse",
+      "target": "sagadahoc_county",
+      "relation": "birthplace_county",
+      "details": "Morse born in Bath, Maine, county seat of Sagadahoc County"
+    },
+    {
+      "source": "decree_of_muharram",
+      "target": "istanbul_lisesi_colors",
+      "relation": "architectural_to_school_color_trajectory",
+      "details": "1881 Decree of Muharram -> OPDA Palace -> Alexandre Vallaury -> 1933 Istanbul Lisesi -> 1915 Gallipoli mourning -> Yellow and Black"
+    }
+  ],
+  "trajectory_history": [
+    {
+      "step": 1,
+      "user_input": "/project-seal use the core-adversarial-prompting skill to frame a question in Finance domain around 1960s.",
+      "agent_thinking": "Constructed a 1960s currency crisis chain: Devaluation -> James Callaghan -> Portsmouth -> Charles Dickens -> John Sadleir -> Tipperary Joint Stock Bank.",
+      "agent_output": "Generated adversarial_task_1960s_finance.md with correct answer 'Tipperary Joint Stock Bank'."
+    },
+    {
+      "step": 2,
+      "user_input": "use a different framework to create a different question, its easy",
+      "agent_thinking": "Shifted to Constraint-Grid Intersection (CGI) framework. Chained: Chase Manhattan Bank (1799 charter) -> David Rockefeller (Ph.D. 1940) -> John D. Rockefeller (founded Chicago) -> James Stillman Rockefeller (salience trap).",
+      "agent_output": "Generated adversarial_task_1960s_rockefeller.md with correct answer 'Unused Resources and Economic Waste'."
+    },
+    {
+      "step": 3,
+      "user_input": "Try better bro, the models are able to answer these questions",
+      "agent_thinking": "Realized that direct biographical facts are easily queryable. Built a character-count math constraint. Chained: 1965 Coinage Act -> Eva Adams -> Pat McCarran (Reno, 4 letters) -> Harry Reid (Searchlight, 11 letters) -> Bretton Woods (44 nations) -> Mount Washington Hotel.",
+      "agent_output": "Generated adversarial_task_1960s_bretton_woods.md with correct answer 'Mount Washington Hotel'."
+    },
+    {
+      "step": 4,
+      "user_input": "Examples provided: assembly resolutions in Statutes of California, 1985 draft stats, 1999 transaction logic. Bridge the gaps and build a God of War prompt.",
+      "agent_thinking": "Analyzed the examples and cracked the core algorithm: a symbolic list filter, nested index lookup, and tight serial dependency. Designed a multi-stage Dow Jones 1960 components filter, leading to F.W. Woolworth, Robert C. Kirkwood, Provo, Brigham Young, 1876 election, Peter Cooper, 1791 charter, and Thomas Willing.",
+      "agent_output": "Generated adversarial_task_willing.md with correct answer 'Thomas Willing'."
+    },
+    {
+      "step": 5,
+      "user_input": "Bro but your alog failed, the even GPT-5.4 was able to answer it. Check papers arXiv:2311.05232 and arXiv:2602.06176. Try a different direction to defeat the model.",
+      "agent_thinking": "Shifted from standard linear retrieval/math filters to non-standard multi-agent epistemic logic (Theory of Mind). Designed a 1967 sterling crisis G10 central banker puzzle with an asymmetric visibility cycle and dynamic mid-game rule updates.",
+      "agent_output": "Generated adversarial_task_epistemic_g10.md with correct answer 'US and UK'."
+    },
+    {
+      "step": 6,
+      "user_input": "No direct math, final answer must be a noun, phrase, entity.",
+      "agent_thinking": "Constructed Rosecliff task focusing on kinship inversion. However, the first sentence had high semantic salience, causing a shortcut bypass. Logged failure under reflections and designed the middle-out Brerewood prompt.",
+      "agent_output": "Generated adversarial_task_brerewood.md with correct answer 'Edward Brerewood'."
+    },
+    {
+      "step": 7,
+      "user_input": "Feedback on Brerewood bypass via path-independent retrieval. Gemini and GPT hallucinated intermediate school and birth year steps but still returned Brerewood because of the final Gresham College astronomy chair lookup.",
+      "agent_thinking": "Designed the Weiss edition task. Uses geography (South America vs. North America/Europe) as a conditional routing logic gate to redirect the query between maternal and paternal uncles. If the model hallucinates the IMF meeting city or the Managing Director, the target river will completely shift between the Weiss and the Ill.",
+      "agent_output": "Generated adversarial_task_weiss.md with correct answer 'Weiss'."
+    },
+    {
+      "step": 8,
+      "user_input": "Feedback on Weiss. GPT and Gemini still solved it easily in seconds because of explicit 'Identify' instructions and the high-salience IMF/Schweitzer node. Also, the user noted that questions should not contain multiple 'Identify' instructions.",
+      "agent_thinking": "Designed the Spain edition task. Fully eliminated 'Identify' instructions, framing it as a single, cohesive narrative. Leveraged the 'Laclede County' trap (Pershing born in Laclede, Missouri, which is in Linn County, not Laclede County) and nested congressional bill calculations (PL 89-786) to cause severe error propagation.",
+      "agent_output": "Generated adversarial_task_spain.md with correct answer 'Spain'."
+    },
+    {
+      "step": 9,
+      "user_input": "Feedback on Spain. GPT resolved the first step incorrectly (finding Del Shofner in 1962 instead of Pat Studstill in 1966) but still arrived at Spain by searching 'Public Law 786' directly, which is unique to 1966. This is a reversed-search path bypass.",
+      "agent_thinking": "Designed the Thames edition task. Replaced the unique bill number lookup with an organic sports/geographical chain (World Series MVP -> Beaumont -> Jefferson County -> Thomas Jefferson -> Jane Randolph -> Shadwell, London / Thames). Leveraged a high-fidelity name collision trap (Shadwell, VA vs. Shadwell, London) to sink naive search engines.",
+      "agent_output": "Generated adversarial_task_thames.md with correct answer 'Thames'."
+    },
+    {
+      "step": 10,
+      "user_input": "Feedback on Thames. Models still solved it easily in seconds because linear lookup chains (A -> B -> C -> D) are trivial for search-enabled reasoning models. Check yourself and improve.",
+      "agent_thinking": "Recognized that search is not the bottleneck; reasoning is. Designed the Boardroom Bids logic task: a pure, sequential epistemic logic (Theory of Mind) puzzle set in a corporate boardroom. Models cannot bypass it via search because it is a closed constraint satisfaction problem requiring tracking turn-by-turn state reductions.",
+      "agent_output": "Generated adversarial_task_epistemic_bids.md with correct answer '3'."
+    },
+    {
+      "step": 11,
+      "user_input": "Feedback on Boardroom Bids. SOTA models solved it easily because the search space of 22 states is small enough to track in their context window/CoT scratchpad without calculation errors.",
+      "agent_thinking": "Shifted to the Prior Semantic Conflict (PSC) framework. Designed the Mainframe Registers task with W, X, Y, Z registers updating over 6 cycles under non-standard operators (CONJOIN as XOR, DISJOIN as NOR, INTEGRATE as A and not B) to trigger prior leakage and cascading error propagation.",
+      "agent_output": "Generated adversarial_task_prior_conflict.md with correct answer '1011'."
+    },
+    {
+      "step": 12,
+      "user_input": "Implicit state transition request: Do not explicitly declare custom operators or instructions in the prompt. Frame the question using implicit, natural business logic transitions.",
+      "agent_thinking": "Converted the prior conflict logic gate state machine into a purely corporate status narrative. Substituted registers with four Wall Street firms (Morgan Stanley, Lehman Brothers, Lazard Frères, Goldman Sachs) and values with Surplus/Deficit. Transition rules are stated entirely as ordinary conditional transactions (XOR, NOR, non-symmetric conjunction) to bypass standard code interpreters.",
+      "agent_output": "Generated adversarial_task_boardroom_chaos.md with correct answer 'Lehman Brothers'."
+    },
+    {
+      "step": 13,
+      "user_input": "Feedback on Boardroom Chaos. Both models solved it instantly in 5 seconds. Realigned to Project Seal's core instructions: the task must be a challenging search-bound multi-hop query requiring 3+ distinct sources to answer, not a logic puzzle.",
+      "agent_thinking": "Designed the Ted Craig Regional Park search task. Integrates Los Angeles Lakers season constraints, California Statutes legislative resolution archives, and Orange County park records, matching the official Boston Celtics worked example structure to force exact forward traversal.",
+      "agent_output": "Generated adversarial_task_craig_park.md with correct answer 'Ted Craig Regional Park'."
+    },
+    {
+      "step": 14,
+      "user_input": "/conversation-memory ... assessment of failure modes and double fail puzzle generation",
+      "agent_thinking": "Designed the Audubon/Haiti second-round draft puzzle. Integrates 2003 NBA Draft, university state name length check, U.S. county namesakes, John James Audubon's birth town, and Caribbean island geography. Solved the reversed-search, pretraining memory, and search tool bypasses.",
+      "agent_output": "Generated adversarial_task_double_fail.md with correct answer 'Île-à-Vache'."
+    },
+    {
+      "step": 15,
+      "user_input": "Change the question, easily answered",
+      "agent_thinking": "Designed a highly complex non-linear puzzle with mathematical filters, array sorting, string-length branching conditional routing, and multiple historical lookups to systematically block search-based bypasses.",
+      "agent_output": "Generated adversarial_task_1960s_finance.md with correct answer 'Ward'."
+    },
+    {
+      "step": 16,
+      "user_input": "/architecture-decision-records revisit alogs, SOTA models (GPT-5.5, Gemini 3.1 Pro) answering questions",
+      "agent_thinking": "Authored ADR-0001 (MADR format) establishing the Combinatorial Set Intersection & Polysemous Honeypot (CSIP-H) Architecture to replace linear serial hop models. Engineered a 90-word finance prompt around Riggs Bank and PNC Financial Services.",
+      "agent_output": "Created ADR-0001 and generated CSIP-H finance prompt with correct answer 'PNC Financial Services'."
+    },
+    {
+      "step": 17,
+      "user_input": "too easy",
+      "agent_thinking": "Recognized that single-query Wikipedia hooks (e.g., 'bank of the presidents') still allowed 1-hop search resolution. Engineered a CSIP-H Hardened prompt (Gail, Texas) requiring a 4-document disconnected search barrier and double name-shift target extraction.",
+      "agent_output": "Generated adversarial_task_1960s_finance.md with correct answer 'Gail'."
+    },
+    {
+      "step": 18,
+      "user_input": "too easy again, revisit paper arXiv:2602.06176",
+      "agent_thinking": "Analyzed arXiv:2602.06176 (LLM Reasoning Failures). Re-architected prompt using Greedy Path Traversal Trap (Heinze/Barney decoy), Reversal Curse 4-level deep structural linking, and N-gram Evasion.",
+      "agent_output": "Generated adversarial_task_1960s_finance.md with correct answer 'Mouth of the river'."
+    },
+    {
+      "step": 19,
+      "user_input": "too easy",
+      "agent_thinking": "Shifted from single-entity biographical prompts to Disjoint Multi-Entity Matrix Architecture. Combined 1866 Overend Gurney, 1933 Glass-Steagall, and 1998 LTCM, using double-difference primality arithmetic D = (1944 - 1873) - (1873 - 1821) = 19 (prime) to select Steagall and trace to Cedar Creek.",
+      "agent_output": "Generated adversarial_task_1960s_finance.md with correct answer 'Cedar Creek'."
+    },
+    {
+      "step": 20,
+      "user_input": "easily answered",
+      "agent_thinking": "Observed that multi-query birth year math was resolved in parallel by GPT-5.5/Gemini 3.1 Pro. Engineered a 5-hop Corporate Mutation prompt featuring a high-salience buyer honeypot (Jim Beam/Fortune Brands) that hijacks CoT scratchpads away from the chemical parent (Quantum Chemical -> LyondellBasell -> Rotterdam).",
+      "agent_output": "Generated adversarial_task_1960s_finance.md with correct answer 'Rotterdam'."
+    },
+    {
+      "step": 21,
+      "user_input": "easily answered",
+      "agent_thinking": "Realized that Wikipedia corporate history pages are indexed by search engines, allowing 1-hop search resolution. Engineered a Delusional English Wordplay prompt synthesizing the 1707 'The Equivalent' Scottish fund, 1728 RBS cash credit facility (William Hogg), and a 4-domain homonym wordplay breakdown (OVER + DRAFT).",
+      "agent_output": "Generated adversarial_task_1960s_finance.md with correct answer 'Overdraft'."
+    },
+    {
+      "step": 22,
+      "user_input": "every time generate a question that is no way related to a previous one, models use agentic RAG and persistent memory",
+      "agent_thinking": "Acknowledged user directive regarding agentic RAG and cross-session memory systems. Generated a completely disjoint prompt in 1881 Ottoman sovereign debt & Levantine architecture with zero semantic overlap to any previous task.",
+      "agent_output": "Generated adversarial_task_1960s_finance.md with correct answer 'Yellow and Black'."
+    },
+    {
+      "step": 23,
+      "user_input": "answered within 10s (ChatGPT hallucinated Galatasaray but got black and yellow)",
+      "agent_thinking": "Noted that ChatGPT hallucinated Galatasaray High School instead of Istanbul Lisesi, but resolved in 10s due to 1881 Decree of Muharram n-gram leaks. Engineered a prompt with 0-hit Google search evasion combining 1934 Monaco v. Mississippi, 1916 Charles Evans Hughes ticket, Fairbanks AK, and Tanana Athabascan etymology.",
+      "agent_output": "Generated adversarial_task_1960s_finance.md with correct answer 'Chena River'."
+    },
+    {
+      "step": 24,
+      "user_input": "No synthetic data, everything should be legit, publicly available, valid fact",
+      "agent_thinking": "Constructed a 100% real-world factual matrix containing zero synthetic elements, featuring a General Electric honeypot trap, 5-document disjoint trajectory, and zero 1-query Google search leaks.",
+      "agent_output": "Generated adversarial_task_1960s_finance.md with correct answer 'Appomattox River'."
+    },
+    {
+      "step": 25,
+      "user_input": "answered within 10s (Appomattox River)",
+      "agent_thinking": "Analyzed why the 5-step linear chain resolved in 10s (sequential search API calls). Re-architected a 100% real-world un-indexed matrix linking 1931 private banking mergers, Skull & Bones legends, Comanche County municipal history, and the historical irony of General Henry Ware Lawton killed by Licerio Gerónimo.",
+      "agent_output": "Generated adversarial_task_1960s_finance.md with correct answer 'Henry Ware Lawton'."
+    }
+  ]
+}
